@@ -6,6 +6,9 @@ Companion scripts and reproducibility utilities for the **`rag_rate` Enterprise 
 - **Main Series — Post 1 (English / Medium):** [Why Small RAG Benchmarks (and MTEB) Lie: Scaling From 50 to 5,000 Wild Office Files](https://medium.com/@windkit/why-small-rag-benchmarks-and-mteb-lie-scaling-from-50-to-5-000-wild-office-files-2e3b0b23bd96)
 - **本編シリーズ 第1回（日本語 / note.com）:** [なぜ小規模RAG検証とMTEBスコアは本番で裏切るのか：50・500・5,000ファイル（120万チャンク）実測](https://note.com/windkit/n/n32c2a37827db)
 
+- **Side Story 1 (English / Medium):** [HTTP 200 OK, Wrong Vectors: Early Runtime Bugs and the Re-Index Trap in Self-Hosted RAG](https://medium.com/@windkit/http-200-ok-wrong-vectors-early-ollama-bugs-and-the-re-index-trap-2d3090a668cc)
+- **番外編 1（日本語 / note.com）:** [HTTP 200 OK のまま誤ベクトルを返す罠：初期ランタイムの計算バグと再インデックス問題](https://note.com/windkit/n/n862fbe8edd38)
+
 ---
 
 ## Included Tools
