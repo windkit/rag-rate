@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "note": "Illustrative 4-dim schema preview. Generate your real full-dimension baseline via: uv run python scripts/embedding_canary.py --mode record",
+  "recorded_at_utc": "2026-11-28T09:35:00+00:00",
+  "ollama_version": "0.40.18",
+  "probe_ids": [
+    "en_q",
+    "en_pos",
+    "en_neg",
+    "ja_q",
+    "ja_pos",
+    "ja_neg",
+    "zh_q",
+    "zh_pos",
+    "xl_en_to_ja_q",
+    "table_ws_stress"
+  ],
+  "models": {
+    "qwen3-embedding:latest": {
+      "model_id": "qwen3-embedding:latest",
+      "model_version_stamp": "qwen3-embedding:latest (ollama/0.40.18)",
+      "ollama_version": "0.40.18",
+      "vector_dim": 4096,
+      "table_stress_ms": 48.2
+    }
+  }
+}
